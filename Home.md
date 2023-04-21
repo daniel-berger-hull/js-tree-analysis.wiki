@@ -5,8 +5,8 @@
 
 This project is an exploration of the Tree and Graph theory , written in Javascript 
 
-* **_Simple-Tree_**:  A Tree graph and Node classes, with basic rendering
-                      It is a springboard to start to explorer more complex Tree topics...
+* **_Simple-Tree_**:  
+A Tree graph and Node classes, with basic rendering. It is a springboard to start to explorer more complex Tree topics...
 
 
 
